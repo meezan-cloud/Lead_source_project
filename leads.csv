@@ -1,0 +1,501 @@
+Lead_ID,City,Course_Interest,Lead_Source
+L001,Hyderabad,Data Science,Website
+L002,Pune,AI/ML,Instagram
+L003,Pune,Data Analytics,Campus Drive
+L004,Bangalore,Data Science,Website
+L005,Chennai,AI/ML,LinkedIn
+L006,Chennai,Data Analytics,Instagram
+L007,Chennai,Data Science,LinkedIn
+L008,Bangalore,Data Analytics,LinkedIn
+L009,Pune,AI/ML,Instagram
+L010,Chennai,Data Science,Instagram
+L011,Hyderabad,AI/ML,Website
+L012,Chennai,AI/ML,Instagram
+L013,Pune,Data Analytics,LinkedIn
+L014,Bangalore,Data Science,Campus Drive
+L015,Chennai,Data Analytics,Instagram
+L016,Hyderabad,AI/ML,Instagram
+L017,Hyderabad,AI/ML,Campus Drive
+L018,Chennai,AI/ML,Instagram
+L019,Pune,Data Science,LinkedIn
+L020,Bangalore,AI/ML,Campus Drive
+L021,Pune,Data Analytics,Campus Drive
+L022,Bangalore,AI/ML,Campus Drive
+L023,Bangalore,Data Science,Campus Drive
+L024,Hyderabad,Data Analytics,LinkedIn
+L025,Hyderabad,Data Science,Campus Drive
+L026,Pune,Data Analytics,Instagram
+L027,Bangalore,AI/ML,Campus Drive
+L028,Hyderabad,Data Analytics,Instagram
+L029,Chennai,Data Science,LinkedIn
+L030,Pune,Data Science,Instagram
+L031,Pune,Data Analytics,Instagram
+L032,Pune,AI/ML,LinkedIn
+L033,Hyderabad,AI/ML,Campus Drive
+L034,Pune,Data Analytics,Campus Drive
+L035,Chennai,Data Analytics,Instagram
+L036,Hyderabad,AI/ML,Instagram
+L037,Chennai,AI/ML,Instagram
+L038,Pune,Data Analytics,Website
+L039,Pune,Data Science,LinkedIn
+L040,Hyderabad,AI/ML,LinkedIn
+L041,Pune,AI/ML,Campus Drive
+L042,Hyderabad,AI/ML,Campus Drive
+L043,Chennai,Data Analytics,Website
+L044,Chennai,AI/ML,Website
+L045,Pune,AI/ML,Campus Drive
+L046,Hyderabad,Data Science,Instagram
+L047,Pune,AI/ML,Instagram
+L048,Pune,Data Science,Website
+L049,Chennai,Data Science,Campus Drive
+L050,Pune,AI/ML,Website
+L051,Chennai,Data Science,LinkedIn
+L052,Hyderabad,Data Science,Instagram
+L053,Pune,Data Science,LinkedIn
+L054,Pune,AI/ML,Campus Drive
+L055,Pune,AI/ML,LinkedIn
+L056,Bangalore,AI/ML,Instagram
+L057,Hyderabad,Data Analytics,LinkedIn
+L058,Bangalore,AI/ML,LinkedIn
+L059,Chennai,Data Analytics,Instagram
+L060,Pune,AI/ML,Website
+L061,Pune,Data Science,LinkedIn
+L062,Chennai,Data Analytics,Instagram
+L063,Hyderabad,Data Analytics,LinkedIn
+L064,Pune,AI/ML,Website
+L065,Pune,Data Analytics,LinkedIn
+L066,Bangalore,Data Analytics,Campus Drive
+L067,Hyderabad,AI/ML,Website
+L068,Chennai,Data Analytics,Campus Drive
+L069,Hyderabad,Data Analytics,Campus Drive
+L070,Pune,Data Analytics,Campus Drive
+L071,Pune,Data Science,Website
+L072,Hyderabad,Data Science,Website
+L073,Chennai,Data Science,Website
+L074,Pune,AI/ML,Website
+L075,Pune,Data Analytics,Instagram
+L076,Hyderabad,AI/ML,Website
+L077,Bangalore,AI/ML,LinkedIn
+L078,Hyderabad,Data Science,LinkedIn
+L079,Chennai,Data Analytics,LinkedIn
+L080,Chennai,Data Analytics,Website
+L081,Chennai,AI/ML,LinkedIn
+L082,Bangalore,Data Analytics,Instagram
+L083,Hyderabad,Data Science,Campus Drive
+L084,Bangalore,Data Science,Website
+L085,Bangalore,AI/ML,Campus Drive
+L086,Hyderabad,AI/ML,Campus Drive
+L087,Chennai,Data Analytics,Website
+L088,Bangalore,Data Science,Campus Drive
+L089,Hyderabad,Data Analytics,Website
+L090,Chennai,Data Science,LinkedIn
+L091,Chennai,AI/ML,Campus Drive
+L092,Pune,AI/ML,Instagram
+L093,Chennai,Data Analytics,LinkedIn
+L094,Bangalore,Data Analytics,Campus Drive
+L095,Hyderabad,Data Science,Campus Drive
+L096,Hyderabad,Data Analytics,Instagram
+L097,Bangalore,AI/ML,Instagram
+L098,Chennai,AI/ML,Campus Drive
+L099,Pune,Data Analytics,Instagram
+L100,Hyderabad,Data Science,LinkedIn
+L101,Chennai,AI/ML,LinkedIn
+L102,Pune,AI/ML,LinkedIn
+L103,Chennai,Data Science,Campus Drive
+L104,Bangalore,Data Analytics,Campus Drive
+L105,Hyderabad,Data Analytics,Website
+L106,Chennai,Data Science,Instagram
+L107,Bangalore,AI/ML,Instagram
+L108,Pune,AI/ML,Campus Drive
+L109,Bangalore,Data Science,Campus Drive
+L110,Bangalore,Data Science,Website
+L111,Chennai,Data Analytics,LinkedIn
+L112,Bangalore,Data Science,Campus Drive
+L113,Hyderabad,AI/ML,Website
+L114,Pune,AI/ML,Website
+L115,Hyderabad,Data Analytics,LinkedIn
+L116,Bangalore,Data Analytics,LinkedIn
+L117,Chennai,Data Science,Campus Drive
+L118,Pune,Data Analytics,Website
+L119,Bangalore,Data Analytics,Campus Drive
+L120,Hyderabad,Data Analytics,Campus Drive
+L121,Bangalore,AI/ML,Instagram
+L122,Bangalore,Data Science,LinkedIn
+L123,Bangalore,AI/ML,Website
+L124,Pune,Data Analytics,Campus Drive
+L125,Bangalore,Data Analytics,Campus Drive
+L126,Chennai,Data Analytics,Website
+L127,Pune,AI/ML,Instagram
+L128,Pune,Data Science,Website
+L129,Chennai,AI/ML,LinkedIn
+L130,Bangalore,Data Science,Instagram
+L131,Pune,AI/ML,Website
+L132,Chennai,AI/ML,Campus Drive
+L133,Bangalore,AI/ML,Instagram
+L134,Chennai,AI/ML,Website
+L135,Bangalore,Data Analytics,Campus Drive
+L136,Pune,AI/ML,Campus Drive
+L137,Hyderabad,Data Analytics,Instagram
+L138,Pune,Data Science,Campus Drive
+L139,Hyderabad,AI/ML,Campus Drive
+L140,Pune,Data Science,Campus Drive
+L141,Hyderabad,Data Science,Instagram
+L142,Chennai,Data Science,Instagram
+L143,Chennai,AI/ML,Instagram
+L144,Pune,Data Analytics,Instagram
+L145,Chennai,Data Analytics,Website
+L146,Hyderabad,Data Analytics,LinkedIn
+L147,Chennai,AI/ML,LinkedIn
+L148,Hyderabad,Data Science,Website
+L149,Chennai,Data Analytics,LinkedIn
+L150,Pune,Data Analytics,Instagram
+L151,Bangalore,Data Science,Instagram
+L152,Bangalore,Data Analytics,Website
+L153,Hyderabad,AI/ML,Instagram
+L154,Pune,AI/ML,Website
+L155,Chennai,Data Science,Instagram
+L156,Hyderabad,Data Science,Campus Drive
+L157,Hyderabad,AI/ML,Campus Drive
+L158,Bangalore,Data Science,Instagram
+L159,Chennai,Data Analytics,Campus Drive
+L160,Chennai,Data Science,Website
+L161,Hyderabad,Data Science,Instagram
+L162,Chennai,AI/ML,Instagram
+L163,Pune,Data Analytics,Campus Drive
+L164,Bangalore,Data Science,Instagram
+L165,Bangalore,Data Analytics,Instagram
+L166,Bangalore,AI/ML,Website
+L167,Pune,Data Science,Instagram
+L168,Hyderabad,Data Analytics,Website
+L169,Hyderabad,Data Analytics,Website
+L170,Chennai,Data Science,Campus Drive
+L171,Bangalore,Data Analytics,Instagram
+L172,Hyderabad,Data Analytics,Campus Drive
+L173,Bangalore,Data Analytics,LinkedIn
+L174,Bangalore,Data Analytics,LinkedIn
+L175,Hyderabad,Data Analytics,Campus Drive
+L176,Pune,Data Analytics,Instagram
+L177,Hyderabad,Data Science,LinkedIn
+L178,Pune,AI/ML,Website
+L179,Chennai,Data Science,Instagram
+L180,Hyderabad,AI/ML,Website
+L181,Bangalore,AI/ML,LinkedIn
+L182,Pune,Data Analytics,Website
+L183,Hyderabad,AI/ML,Instagram
+L184,Chennai,AI/ML,Campus Drive
+L185,Hyderabad,AI/ML,Website
+L186,Pune,Data Analytics,Campus Drive
+L187,Pune,Data Science,LinkedIn
+L188,Chennai,AI/ML,Instagram
+L189,Pune,AI/ML,Campus Drive
+L190,Bangalore,AI/ML,Website
+L191,Chennai,Data Science,Instagram
+L192,Pune,Data Analytics,Campus Drive
+L193,Hyderabad,AI/ML,Campus Drive
+L194,Bangalore,Data Science,Instagram
+L195,Chennai,Data Science,Instagram
+L196,Hyderabad,Data Analytics,LinkedIn
+L197,Pune,AI/ML,Campus Drive
+L198,Pune,Data Science,LinkedIn
+L199,Hyderabad,Data Science,Campus Drive
+L200,Pune,Data Science,Instagram
+L201,Chennai,Data Science,Campus Drive
+L202,Bangalore,AI/ML,LinkedIn
+L203,Hyderabad,Data Analytics,Campus Drive
+L204,Bangalore,Data Science,Instagram
+L205,Pune,AI/ML,Campus Drive
+L206,Hyderabad,AI/ML,LinkedIn
+L207,Hyderabad,AI/ML,Website
+L208,Chennai,Data Science,Campus Drive
+L209,Hyderabad,Data Science,Campus Drive
+L210,Pune,Data Analytics,Campus Drive
+L211,Bangalore,AI/ML,Website
+L212,Pune,AI/ML,LinkedIn
+L213,Pune,AI/ML,LinkedIn
+L214,Chennai,AI/ML,LinkedIn
+L215,Pune,Data Science,Campus Drive
+L216,Chennai,AI/ML,LinkedIn
+L217,Chennai,Data Science,Website
+L218,Chennai,AI/ML,Instagram
+L219,Pune,AI/ML,LinkedIn
+L220,Pune,AI/ML,Campus Drive
+L221,Bangalore,AI/ML,Instagram
+L222,Bangalore,Data Analytics,Instagram
+L223,Bangalore,Data Science,Instagram
+L224,Pune,AI/ML,Website
+L225,Bangalore,Data Science,Campus Drive
+L226,Chennai,AI/ML,Website
+L227,Chennai,Data Science,Instagram
+L228,Chennai,Data Analytics,Campus Drive
+L229,Chennai,AI/ML,LinkedIn
+L230,Hyderabad,Data Analytics,LinkedIn
+L231,Hyderabad,AI/ML,Instagram
+L232,Hyderabad,Data Science,Instagram
+L233,Pune,Data Analytics,Instagram
+L234,Pune,AI/ML,LinkedIn
+L235,Chennai,Data Science,Instagram
+L236,Hyderabad,AI/ML,Instagram
+L237,Hyderabad,Data Science,LinkedIn
+L238,Hyderabad,Data Science,LinkedIn
+L239,Bangalore,Data Analytics,Instagram
+L240,Hyderabad,Data Science,Website
+L241,Chennai,Data Analytics,Instagram
+L242,Hyderabad,AI/ML,Campus Drive
+L243,Pune,Data Analytics,Website
+L244,Hyderabad,AI/ML,Instagram
+L245,Bangalore,Data Analytics,Instagram
+L246,Hyderabad,Data Science,LinkedIn
+L247,Bangalore,Data Analytics,Instagram
+L248,Hyderabad,Data Science,Campus Drive
+L249,Chennai,Data Analytics,LinkedIn
+L250,Bangalore,Data Analytics,Instagram
+L251,Chennai,AI/ML,Website
+L252,Pune,Data Science,Campus Drive
+L253,Pune,Data Science,Website
+L254,Hyderabad,AI/ML,Website
+L255,Pune,Data Science,Website
+L256,Chennai,Data Science,Website
+L257,Pune,AI/ML,Instagram
+L258,Bangalore,Data Analytics,Campus Drive
+L259,Hyderabad,Data Analytics,Website
+L260,Chennai,Data Analytics,LinkedIn
+L261,Chennai,Data Analytics,Campus Drive
+L262,Hyderabad,AI/ML,LinkedIn
+L263,Hyderabad,Data Analytics,Instagram
+L264,Hyderabad,AI/ML,Campus Drive
+L265,Hyderabad,Data Science,Campus Drive
+L266,Bangalore,AI/ML,Instagram
+L267,Hyderabad,Data Analytics,Instagram
+L268,Hyderabad,Data Analytics,Campus Drive
+L269,Hyderabad,Data Science,Website
+L270,Pune,AI/ML,LinkedIn
+L271,Hyderabad,Data Analytics,Website
+L272,Bangalore,Data Science,Website
+L273,Pune,AI/ML,Campus Drive
+L274,Chennai,AI/ML,Instagram
+L275,Hyderabad,AI/ML,Campus Drive
+L276,Bangalore,Data Analytics,Website
+L277,Bangalore,Data Science,Website
+L278,Bangalore,AI/ML,Instagram
+L279,Bangalore,Data Analytics,Website
+L280,Bangalore,AI/ML,Website
+L281,Hyderabad,Data Analytics,Website
+L282,Bangalore,Data Analytics,Campus Drive
+L283,Pune,Data Analytics,Campus Drive
+L284,Chennai,AI/ML,LinkedIn
+L285,Hyderabad,Data Analytics,Campus Drive
+L286,Bangalore,AI/ML,LinkedIn
+L287,Chennai,Data Analytics,Instagram
+L288,Chennai,Data Analytics,Campus Drive
+L289,Hyderabad,AI/ML,LinkedIn
+L290,Bangalore,AI/ML,Campus Drive
+L291,Chennai,Data Science,LinkedIn
+L292,Pune,Data Science,Instagram
+L293,Hyderabad,Data Science,Campus Drive
+L294,Hyderabad,Data Analytics,LinkedIn
+L295,Hyderabad,AI/ML,LinkedIn
+L296,Hyderabad,AI/ML,Website
+L297,Bangalore,Data Analytics,Instagram
+L298,Chennai,Data Science,Website
+L299,Bangalore,AI/ML,Website
+L300,Hyderabad,Data Science,Instagram
+L301,Bangalore,Data Science,Campus Drive
+L302,Pune,Data Analytics,LinkedIn
+L303,Chennai,Data Analytics,Website
+L304,Pune,AI/ML,LinkedIn
+L305,Chennai,AI/ML,Campus Drive
+L306,Pune,AI/ML,LinkedIn
+L307,Hyderabad,Data Science,Website
+L308,Hyderabad,Data Science,LinkedIn
+L309,Bangalore,Data Science,Website
+L310,Pune,AI/ML,LinkedIn
+L311,Pune,Data Science,Website
+L312,Bangalore,Data Science,Website
+L313,Pune,Data Science,Instagram
+L314,Hyderabad,AI/ML,Instagram
+L315,Bangalore,Data Science,Instagram
+L316,Chennai,AI/ML,Campus Drive
+L317,Chennai,Data Analytics,Campus Drive
+L318,Bangalore,Data Analytics,LinkedIn
+L319,Bangalore,Data Analytics,Website
+L320,Chennai,AI/ML,Instagram
+L321,Chennai,Data Science,Instagram
+L322,Bangalore,Data Science,Website
+L323,Bangalore,Data Science,Website
+L324,Chennai,Data Science,Instagram
+L325,Bangalore,Data Analytics,LinkedIn
+L326,Pune,Data Analytics,LinkedIn
+L327,Hyderabad,AI/ML,Website
+L328,Bangalore,Data Analytics,Website
+L329,Hyderabad,AI/ML,LinkedIn
+L330,Pune,AI/ML,Instagram
+L331,Pune,Data Analytics,Campus Drive
+L332,Chennai,Data Science,Instagram
+L333,Chennai,AI/ML,Website
+L334,Bangalore,Data Science,Website
+L335,Bangalore,AI/ML,Campus Drive
+L336,Hyderabad,Data Analytics,Campus Drive
+L337,Bangalore,Data Analytics,Campus Drive
+L338,Hyderabad,Data Science,Campus Drive
+L339,Bangalore,AI/ML,Campus Drive
+L340,Bangalore,Data Analytics,Campus Drive
+L341,Chennai,AI/ML,Website
+L342,Bangalore,Data Science,LinkedIn
+L343,Hyderabad,Data Analytics,Website
+L344,Hyderabad,Data Analytics,Website
+L345,Bangalore,Data Analytics,Instagram
+L346,Bangalore,AI/ML,Instagram
+L347,Chennai,Data Analytics,Campus Drive
+L348,Bangalore,Data Analytics,Instagram
+L349,Pune,Data Science,Campus Drive
+L350,Chennai,Data Science,Website
+L351,Hyderabad,AI/ML,LinkedIn
+L352,Bangalore,AI/ML,Website
+L353,Pune,Data Science,Instagram
+L354,Hyderabad,AI/ML,Campus Drive
+L355,Pune,Data Science,Campus Drive
+L356,Pune,AI/ML,Instagram
+L357,Chennai,AI/ML,Website
+L358,Chennai,Data Science,Instagram
+L359,Pune,AI/ML,LinkedIn
+L360,Pune,Data Analytics,LinkedIn
+L361,Chennai,AI/ML,Website
+L362,Chennai,Data Analytics,Website
+L363,Bangalore,Data Analytics,Instagram
+L364,Chennai,Data Analytics,Instagram
+L365,Hyderabad,Data Science,Campus Drive
+L366,Hyderabad,Data Science,Campus Drive
+L367,Pune,AI/ML,LinkedIn
+L368,Pune,Data Science,Website
+L369,Bangalore,Data Analytics,Campus Drive
+L370,Hyderabad,Data Science,Website
+L371,Pune,AI/ML,LinkedIn
+L372,Chennai,Data Analytics,Instagram
+L373,Bangalore,Data Analytics,Instagram
+L374,Bangalore,AI/ML,Instagram
+L375,Bangalore,Data Analytics,LinkedIn
+L376,Pune,Data Analytics,Instagram
+L377,Chennai,Data Science,Campus Drive
+L378,Bangalore,Data Science,Campus Drive
+L379,Hyderabad,AI/ML,Instagram
+L380,Hyderabad,AI/ML,LinkedIn
+L381,Bangalore,AI/ML,LinkedIn
+L382,Hyderabad,Data Science,Instagram
+L383,Pune,Data Analytics,Instagram
+L384,Pune,Data Analytics,Instagram
+L385,Chennai,Data Science,Website
+L386,Bangalore,Data Analytics,LinkedIn
+L387,Chennai,AI/ML,Website
+L388,Pune,AI/ML,Website
+L389,Hyderabad,Data Analytics,LinkedIn
+L390,Chennai,Data Analytics,LinkedIn
+L391,Pune,AI/ML,LinkedIn
+L392,Chennai,Data Science,LinkedIn
+L393,Hyderabad,Data Science,Website
+L394,Hyderabad,Data Science,Website
+L395,Hyderabad,Data Analytics,Website
+L396,Chennai,Data Science,Website
+L397,Pune,Data Science,Campus Drive
+L398,Pune,AI/ML,Instagram
+L399,Bangalore,AI/ML,LinkedIn
+L400,Bangalore,Data Science,Website
+L401,Hyderabad,AI/ML,Instagram
+L402,Chennai,Data Analytics,Website
+L403,Pune,AI/ML,Website
+L404,Bangalore,Data Analytics,Website
+L405,Bangalore,AI/ML,Campus Drive
+L406,Pune,Data Science,LinkedIn
+L407,Bangalore,AI/ML,Instagram
+L408,Chennai,Data Analytics,Website
+L409,Bangalore,Data Science,Campus Drive
+L410,Bangalore,Data Analytics,Campus Drive
+L411,Bangalore,Data Science,Instagram
+L412,Hyderabad,AI/ML,LinkedIn
+L413,Bangalore,Data Analytics,Instagram
+L414,Pune,Data Science,Instagram
+L415,Hyderabad,Data Science,Campus Drive
+L416,Chennai,Data Science,Website
+L417,Chennai,Data Analytics,Instagram
+L418,Pune,AI/ML,LinkedIn
+L419,Chennai,Data Science,Website
+L420,Pune,Data Science,LinkedIn
+L421,Bangalore,Data Science,LinkedIn
+L422,Bangalore,Data Analytics,Campus Drive
+L423,Hyderabad,AI/ML,Instagram
+L424,Bangalore,Data Science,LinkedIn
+L425,Pune,Data Science,Website
+L426,Pune,AI/ML,Instagram
+L427,Bangalore,Data Science,Instagram
+L428,Chennai,AI/ML,Instagram
+L429,Bangalore,AI/ML,Website
+L430,Chennai,Data Analytics,Campus Drive
+L431,Hyderabad,Data Science,Instagram
+L432,Chennai,AI/ML,Campus Drive
+L433,Hyderabad,Data Science,Campus Drive
+L434,Hyderabad,AI/ML,LinkedIn
+L435,Bangalore,AI/ML,Website
+L436,Hyderabad,Data Analytics,Instagram
+L437,Pune,AI/ML,Campus Drive
+L438,Chennai,AI/ML,Campus Drive
+L439,Hyderabad,Data Science,Instagram
+L440,Bangalore,Data Analytics,Campus Drive
+L441,Pune,Data Analytics,Instagram
+L442,Hyderabad,Data Analytics,Website
+L443,Pune,AI/ML,Campus Drive
+L444,Chennai,Data Analytics,LinkedIn
+L445,Pune,AI/ML,Instagram
+L446,Bangalore,AI/ML,Campus Drive
+L447,Hyderabad,Data Analytics,Instagram
+L448,Hyderabad,AI/ML,LinkedIn
+L449,Pune,AI/ML,Instagram
+L450,Pune,Data Analytics,Campus Drive
+L451,Hyderabad,AI/ML,LinkedIn
+L452,Hyderabad,Data Analytics,Campus Drive
+L453,Bangalore,AI/ML,Website
+L454,Chennai,AI/ML,Website
+L455,Chennai,Data Analytics,Instagram
+L456,Pune,Data Science,Instagram
+L457,Pune,Data Analytics,Instagram
+L458,Bangalore,Data Analytics,Campus Drive
+L459,Hyderabad,Data Analytics,Website
+L460,Pune,Data Analytics,Campus Drive
+L461,Hyderabad,Data Science,Website
+L462,Hyderabad,AI/ML,LinkedIn
+L463,Chennai,Data Science,Campus Drive
+L464,Chennai,Data Analytics,Instagram
+L465,Hyderabad,Data Science,LinkedIn
+L466,Hyderabad,Data Science,Campus Drive
+L467,Pune,AI/ML,Instagram
+L468,Pune,Data Analytics,LinkedIn
+L469,Hyderabad,Data Science,Instagram
+L470,Bangalore,Data Science,LinkedIn
+L471,Hyderabad,AI/ML,Website
+L472,Pune,Data Analytics,LinkedIn
+L473,Chennai,AI/ML,LinkedIn
+L474,Hyderabad,AI/ML,Instagram
+L475,Bangalore,AI/ML,Website
+L476,Pune,Data Analytics,Campus Drive
+L477,Pune,Data Science,Instagram
+L478,Hyderabad,Data Science,Campus Drive
+L479,Hyderabad,Data Science,LinkedIn
+L480,Pune,Data Science,Campus Drive
+L481,Hyderabad,Data Science,Website
+L482,Bangalore,AI/ML,Instagram
+L483,Hyderabad,AI/ML,Website
+L484,Pune,AI/ML,LinkedIn
+L485,Pune,AI/ML,LinkedIn
+L486,Hyderabad,Data Analytics,Campus Drive
+L487,Hyderabad,Data Science,Campus Drive
+L488,Hyderabad,AI/ML,LinkedIn
+L489,Chennai,Data Science,LinkedIn
+L490,Hyderabad,Data Science,Website
+L491,Chennai,Data Analytics,LinkedIn
+L492,Hyderabad,AI/ML,Website
+L493,Chennai,AI/ML,Campus Drive
+L494,Hyderabad,AI/ML,Campus Drive
+L495,Bangalore,Data Science,Instagram
+L496,Hyderabad,Data Analytics,Instagram
+L497,Pune,Data Analytics,Website
+L498,Pune,AI/ML,Instagram
+L499,Pune,Data Science,Campus Drive
+L500,Pune,AI/ML,LinkedIn
